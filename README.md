@@ -1,12 +1,20 @@
-# React + Vite
+# Netflix UI Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React practice project recreating parts of the Netflix interface. It is not affiliated with Netflix.
 
-Currently, two official plugins are available:
+**Status:** work in progress. The navigation bar is in place; the footer, title cards, login and player are not yet connected to the page.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Built with
 
-## Expanding the ESLint configuration
+React 19, Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting started
+
+Requires Node.js 20.19 or later.
+
+```bash
+git clone https://github.com/Ehteshamul-Haque-Siam/nfclone.git
+cd nfclone
+npm install
+npm run dev
+```
